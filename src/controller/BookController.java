@@ -10,8 +10,8 @@ public class BookController {
     public void run(){
 
         //user actions
-        service.addBook(new Book(1, "Clean Code", "Robert M"));
-        service.addBook(new Book(2,"Effective Java", "Ram G"));
+        service.addBook(new Book(1, "Clean Code", "Robert"));
+        service.addBook(new Book(2,"Crack Coding Interview", "John"));
 
         System.out.println("All Books: ");
         service.showAllBooks();
